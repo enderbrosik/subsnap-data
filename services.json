@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updated": "2026-11-16",
+  "version": 8,
+  "updated": "2026-12-02",
   "note": "Plan prices come from each service's own website on the 'updated' date and change over time. Shared by the iPhone/Mac and Android/Windows apps. 'category' sets the category when a service is picked from the list; 'hidden' keeps a catch-all entry out of that list.",
   "services": [
     {
@@ -772,6 +772,16 @@
               "name": "Premium",
               "price": 15.99,
               "cycle": "monthly"
+            },
+            {
+              "name": "Premium yearly",
+              "price": 159.9,
+              "cycle": "yearly"
+            },
+            {
+              "name": "Standard yearly",
+              "price": 109.9,
+              "cycle": "yearly"
             }
           ]
         },
@@ -813,6 +823,16 @@
               "name": "Premium",
               "price": 15.99,
               "cycle": "monthly"
+            },
+            {
+              "name": "Premium yearly",
+              "price": 159.9,
+              "cycle": "yearly"
+            },
+            {
+              "name": "Standard yearly",
+              "price": 119.9,
+              "cycle": "yearly"
             }
           ]
         },
